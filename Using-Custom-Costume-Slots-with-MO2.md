@@ -1,3 +1,5 @@
+## Installation
+
 - [Download Custom Costume Slot tool here.](https://gamebanana.com/mods/347715)
 - Install it to Mod Organizer 2. You can simply drag and drop the zip file into MO2.
 - You'll be presented with this dialog. Set the Display Name accordingly, and click on OK.
