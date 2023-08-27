@@ -17,4 +17,4 @@
 
 - To add the .pak into the tool's `costumes` folder, use the **Explore Virtual Folder** option. It'll open an instance of Explorer++ that'll allow you to move files into the folder.
 - Once you're done, in MO2, choose **CustomSlots** and click on **Run**. This will run CustomSlots with MO2's virtual folder system.
-
+- Use the tools as instructed. Close the tool once you're done, and subsequently unlock MO2.
